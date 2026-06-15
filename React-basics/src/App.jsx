@@ -3,20 +3,27 @@ import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import './App.css'
+import Header from './Components/Header'
+import Home from './Components/Home'
+import Events from './Components/Events'
+import CounterApp from './Components/CounterApp'
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
     <>
-      <h1 className= "h1">Hello World</h1>
+      {/* <h1 className= "h1">Hello World</h1>
     <h1>Hello World</h1>
 
 <div>
   <label htmlFor= "gender">Hellpo</label>
   <input type="text" name="" id="gender" />
-</div>
+</div> */}
 
+
+      <Header title={"Aptech"} />
+      {/* <Home /> */}
+      {/* <Events/> */}
+      <CounterApp/>
     </>
   )
 }
